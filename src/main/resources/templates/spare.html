@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head th:replace="~{fragment::head}"></head>
+<style>
+    body {
+        background-color: #050505;
+        color: #ffffff;
+    }
+
+    .noise-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 50;
+        opacity: 0.04;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    .product-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(5px);
+        transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+        border-color: #FF5E00;
+        box-shadow: 0 0 30px rgba(255, 94, 0, 0.1);
+        transform: translateY(-5px);
+    }
+</style>
+<body class="bg-brand-black text-gray-300 font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+<div class="noise-overlay"></div>
+
+<nav th:replace="~{fragment::header}"></nav>
+
+<header class="relative pt-20 pb-16 overflow-hidden border-b border-white/5">
+    <div class="absolute inset-0 bg-tech-grid bg-[length:20px_20px] opacity-20"></div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10 flex flex-col md:flex-row justify-between items-end gap-6">
+        <div>
+            <div class="flex items-center gap-2 mb-4 text-brand-orange text-xs font-bold uppercase tracking-widest">
+                <i class="fa-solid fa-boxes-stacked"></i> Inventory Status: Active
+            </div>
+            <h1 class="text-4xl md:text-6xl font-heading font-bold text-white mb-2">GENUINE SPARES</h1>
+            <p class="text-gray-400 text-lg max-w-lg">
+                100% Original Copper Wire, Bearings, and Power Tool components. Wholesale rates for mechanics in
+                Barabanki.
+            </p>
+        </div>
+
+        <div class="flex gap-2 overflow-x-auto pb-2 md:pb-0">
+            <button class="px-4 py-2 rounded-full bg-white text-black font-bold text-xs hover:bg-brand-orange transition">
+                All
+            </button>
+            <button class="px-4 py-2 rounded-full border border-white/20 text-gray-400 font-bold text-xs hover:border-white hover:text-white transition">
+                Winding
+            </button>
+            <button class="px-4 py-2 rounded-full border border-white/20 text-gray-400 font-bold text-xs hover:border-white hover:text-white transition">
+                Tools
+            </button>
+            <button class="px-4 py-2 rounded-full border border-white/20 text-gray-400 font-bold text-xs hover:border-white hover:text-white transition">
+                Bearings
+            </button>
+        </div>
+    </div>
+</header>
+
+<section class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-heading font-bold text-white mb-8 border-l-4 border-brand-orange pl-4">Featured
+            Components</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <span class="absolute top-2 left-2 bg-brand-orange text-black text-[10px] font-bold px-2 py-0.5 rounded">BEST SELLER</span>
+                    <i class="fa-solid fa-ring text-6xl text-brand-orange group-hover:scale-110 transition duration-500"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Super Enameled Copper</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Brand</span>
+                        <span class="text-xs font-bold text-brand-blue">RR SHRAMIK</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">High conductivity double-coat wire. Available in all
+                    SWG gauges (18-36) for motors.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Copper%20Wire"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="200">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <i class="fa-regular fa-circle-dot text-6xl text-gray-400 group-hover:text-white group-hover:rotate-90 transition duration-700"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Ball Bearings</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Brand</span>
+                        <span class="text-xs font-bold text-brand-blue">SKF / NBC</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">6201, 6202, 6203, 6305 series available. Original
+                    heavy duty bearings for fan and motors.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Bearings"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="300">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <i class="fa-solid fa-battery-full text-6xl text-gray-400 group-hover:text-white transition duration-500"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Running Capacitors</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Brand</span>
+                        <span class="text-xs font-bold text-brand-blue">TIBCON</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">2.5 mfd to 72 mfd. Oil filled and dry type for
+                    submersible panels and fans.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Capacitors"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="400">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <i class="fa-solid fa-screwdriver-wrench text-6xl text-gray-400 group-hover:text-white transition duration-500"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Tool Armatures</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Type</span>
+                        <span class="text-xs font-bold text-brand-blue">Copper</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">Replacement armatures for Drill machines (Bosch
+                    2-20), Grinders (801), and Cutters.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Armature"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="500">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <i class="fa-solid fa-fire-burner text-6xl text-brand-orange group-hover:scale-110 transition duration-500"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Welding Kit</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Duty</span>
+                        <span class="text-xs font-bold text-brand-blue">600 AMP</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">Heavy duty brass holders, Earth clamps, and flexible
+                    copper welding cable.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Welding%20Kit"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+            <div class="product-card rounded-xl p-4 group" data-aos="fade-up" data-aos-delay="600">
+                <div class="relative h-48 bg-black/40 rounded-lg flex items-center justify-center mb-4 overflow-hidden border border-white/5">
+                    <i class="fa-solid fa-snowflake text-6xl text-blue-400 group-hover:rotate-180 transition duration-700"></i>
+                </div>
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-bold text-white font-heading">Cooling Fans</h3>
+                    <div class="text-right">
+                        <span class="block text-[10px] text-gray-500 uppercase">Volts</span>
+                        <span class="text-xs font-bold text-brand-blue">220V AC</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mb-4 line-clamp-2">High speed axial fans for Welding machines and Panel
+                    cooling. 4-inch & 6-inch.</p>
+                <a href="https://wa.me/917905245804?text=Price%20for%20Cooling%20Fan"
+                   class="w-full py-2 rounded bg-white/5 border border-white/10 text-center block text-sm font-bold hover:bg-brand-orange hover:text-black hover:border-brand-orange transition">
+                    Check Price
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="py-20 relative overflow-hidden">
+    <div class="absolute inset-0 bg-brand-orange/10 transform -skew-y-2 z-0"></div>
+    <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
+        <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-6">WORKSHOP OWNER?</h2>
+        <p class="text-gray-300 text-lg mb-8">
+            We provide <span class="text-brand-orange font-bold">Wholesale Rates</span> on Varnish, Sleeves, and Copper
+            Reels for other repair shops in Nawabganj & Barabanki.
+        </p>
+        <a href="https://wa.me/917905245804?text=I%20am%20a%20mechanic,%20need%20wholesale%20rates"
+           class="inline-flex items-center gap-2 px-8 py-4 bg-white text-black font-bold text-lg rounded-full hover:bg-brand-orange hover:text-white transition shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+            <i class="fa-solid fa-handshake"></i> Partner With Us
+        </a>
+    </div>
+</section>
+
+<footer th:replace="~{fragment::footer}"></footer>
+
+<div th:replace="~{fragment :: js}"></div>
+</body>
+</html>

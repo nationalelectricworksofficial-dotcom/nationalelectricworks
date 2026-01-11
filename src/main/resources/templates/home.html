@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head th:replace="~{fragment::head}"></head>
+<body class="bg-brand-black text-gray-300 font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+<nav th:replace="~{fragment::header}"></nav>
+
+<!--Contents-->
+
+<section id="home" class="relative min-h-[85vh] flex items-center overflow-hidden border-b border-white/5">
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1565610012903-518206d28941?q=80&w=2070&auto=format&fit=crop"
+             class="w-full h-full object-cover opacity-20">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/90 to-transparent"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 relative z-10 w-full pt-10">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20 text-brand-accent text-xs font-bold uppercase mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+                    Nawabganj's Trusted Workshop
+                </div>
+                <h1 class="font-heading text-4xl lg:text-6xl font-extrabold text-white leading-[1.1] mb-6">
+                    Expert Repairs for <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-yellow-500">Heavy Industrial</span>
+                    <br>
+                    & Domestic Needs.
+                </h1>
+                <p class="text-lg text-gray-400 mb-8 max-w-lg leading-relaxed">
+                    Specializing in <strong>3-Phase Generators, RMC Panels, and Submersible Winding</strong>. We are the
+                    authorized sales and repair center for Inverter Welding Machines on the Ayodhya-Lucknow Highway.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact"
+                       class="bg-brand-orange text-white px-8 py-4 rounded-lg font-bold hover:bg-orange-600 transition flex items-center justify-center gap-2 shadow-lg shadow-orange-900/20">
+                        <i class="fa-solid fa-location-dot"></i> Locate Shop
+                    </a>
+                    <a href="https://wa.me/917905245804"
+                       class="bg-white/5 backdrop-blur border border-white/10 text-white px-8 py-4 rounded-lg font-bold hover:bg-white/10 transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-500 text-xl"></i> WhatsApp Us
+                    </a>
+                </div>
+            </div>
+
+            <div class="hidden lg:block" data-aos="fade-left">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-brand-dark border border-white/10 p-6 rounded-xl hover:border-brand-orange transition group">
+                        <i class="fa-solid fa-industry text-3xl text-gray-500 group-hover:text-brand-orange mb-4"></i>
+                        <h3 class="text-white font-bold">RMC & Panels</h3>
+                        <p class="text-xs text-gray-500 mt-1">Ready Mix Concrete & Starters</p>
+                    </div>
+                    <div class="bg-brand-dark border border-white/10 p-6 rounded-xl hover:border-brand-orange transition group">
+                        <i class="fa-solid fa-water text-3xl text-gray-500 group-hover:text-brand-orange mb-4"></i>
+                        <h3 class="text-white font-bold">Submersibles</h3>
+                        <p class="text-xs text-gray-500 mt-1">Winding & Repair</p>
+                    </div>
+                    <div class="bg-brand-dark border border-white/10 p-6 rounded-xl hover:border-brand-orange transition group">
+                        <i class="fa-solid fa-bolt text-3xl text-gray-500 group-hover:text-brand-orange mb-4"></i>
+                        <h3 class="text-white font-bold">Generators</h3>
+                        <p class="text-xs text-gray-500 mt-1">3-Phase Repair</p>
+                    </div>
+                    <div class="bg-brand-dark border border-white/10 p-6 rounded-xl hover:border-brand-orange transition group">
+                        <i class="fa-solid fa-fire-burner text-3xl text-gray-500 group-hover:text-brand-orange mb-4"></i>
+                        <h3 class="text-white font-bold">Welding</h3>
+                        <p class="text-xs text-gray-500 mt-1">Inverter & Arc Machines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="py-20 relative bg-brand-black">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <span class="text-brand-orange font-bold uppercase tracking-widest text-xs">Our Expertise</span>
+            <h2 class="text-3xl lg:text-5xl font-heading font-bold text-white mt-2">Complete Electric Works</h2>
+            <div class="w-24 h-1 bg-brand-dark mx-auto mt-6 rounded-full overflow-hidden">
+                <div class="w-12 h-full bg-brand-orange"></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[280px]">
+
+            <div class="md:col-span-2 row-span-1 md:row-span-2 group relative overflow-hidden rounded-2xl border border-white/10 bg-brand-dark p-8 flex flex-col justify-end">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-brand-dark/50 to-transparent z-10"></div>
+                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=2069&auto=format&fit=crop"
+                     class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition duration-700 z-0">
+                <div class="relative z-20">
+                    <div class="w-12 h-12 bg-brand-accent text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-fan"></i></div>
+                    <h3 class="text-3xl font-bold text-white font-heading">Motor & Submersible Winding</h3>
+                    <p class="text-gray-300 mt-2 max-w-lg">Complete rewinding services using high-grade copper wire. We
+                        specialize in <strong>Submersible Pumps</strong>, Openwell pumps, and Varnish baking for long
+                        life.</p>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-brand-dark p-6 hover:bg-white/5 transition">
+                <div class="w-12 h-12 bg-purple-600 text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-server"></i></div>
+                <h3 class="text-xl font-bold text-white font-heading">RMC & Panels</h3>
+                <p class="text-gray-400 mt-2 text-sm leading-relaxed">Specialized repair for <strong>Ready Mix Concrete
+                    (RMC) Panels</strong>, Starters, and Industrial Control Panels.</p>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-brand-dark p-6 hover:bg-white/5 transition">
+                <div class="w-12 h-12 bg-green-600 text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-bolt"></i></div>
+                <h3 class="text-xl font-bold text-white font-heading">3-Phase Generators</h3>
+                <p class="text-gray-400 mt-2 text-sm leading-relaxed">Repair and maintenance of heavy-duty 3-Phase
+                    Gen-sets and alternators.</p>
+            </div>
+
+            <div class="md:col-span-2 group relative overflow-hidden rounded-2xl border border-white/10 bg-brand-dark p-6 flex items-center justify-between">
+                <div class="relative z-10 max-w-md">
+                    <div class="w-12 h-12 bg-brand-orange text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-fire-burner"></i></div>
+                    <h3 class="text-2xl font-bold text-white font-heading">Welding Machines</h3>
+                    <p class="text-gray-400 mt-2">Repair service for all types: <strong>Inverter Welding
+                        Machines</strong> (IGBT/MOSFET) and Traditional Arc Welding Transformers.</p>
+                </div>
+                <i class="fa-solid fa-helmet-safety text-9xl text-white/5 absolute right-4 bottom-4"></i>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-brand-dark p-6 hover:bg-white/5 transition">
+                <div class="w-12 h-12 bg-gray-600 text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3 class="text-xl font-bold text-white font-heading">Power Tools</h3>
+                <p class="text-gray-400 mt-2 text-sm">Armature and field coil repair for drills, grinders, and
+                    cutters.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="welding" class="py-20 bg-brand-dark border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div>
+                <span class="text-brand-orange font-bold uppercase tracking-widest text-xs">Shop Sales</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mt-2">Buy Welding Machines</h2>
+                <p class="text-gray-400 mt-2">Authorized sales of heavy duty Inverter Machines.</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-brand-black border border-white/10 rounded-xl p-6 hover:border-brand-orange transition group">
+                <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-charging-station text-6xl text-gray-500 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">200A Inverter Welder</h3>
+                <p class="text-sm text-gray-400 mb-4">Single Phase, IGBT Technology, Lightweight.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-brand-orange font-bold">In Stock</span>
+                    <a href="#contact"
+                       class="text-white bg-white/10 px-4 py-2 rounded hover:bg-brand-orange transition text-sm">Call
+                        for Price</a>
+                </div>
+            </div>
+            <div class="bg-brand-black border border-white/10 rounded-xl p-6 hover:border-brand-orange transition group">
+                <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-server text-6xl text-gray-500 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">300A Industrial Welder</h3>
+                <p class="text-sm text-gray-400 mb-4">3-Phase, Heavy Duty Continuous Welding.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-brand-orange font-bold">In Stock</span>
+                    <a href="#contact"
+                       class="text-white bg-white/10 px-4 py-2 rounded hover:bg-brand-orange transition text-sm">Call
+                        for Price</a>
+                </div>
+            </div>
+            <div class="bg-brand-black border border-white/10 rounded-xl p-6 hover:border-brand-orange transition group">
+                <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-plug text-6xl text-gray-500 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">Spares & Accessories</h3>
+                <p class="text-sm text-gray-400 mb-4">Holders, Copper Cables, Earth Clamps, Helmets.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-brand-orange font-bold">Available</span>
+                    <a href="#contact"
+                       class="text-white bg-white/10 px-4 py-2 rounded hover:bg-brand-orange transition text-sm">Visit
+                        Shop</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="bg-brand-orange rounded-3xl p-1 md:p-12 overflow-hidden shadow-2xl">
+            <div class="bg-brand-black rounded-2xl p-8 md:p-12 border border-white/10 flex flex-col md:flex-row gap-12">
+
+                <div class="md:w-1/2">
+                    <span class="text-brand-orange font-bold uppercase tracking-widest text-xs mb-2 block">Visit Us Today</span>
+                    <h2 class="text-3xl font-heading font-bold text-white mb-6">National Electric Works</h2>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0 text-brand-orange">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Address</h4>
+                                <p class="text-gray-400 text-sm mt-1">
+                                    Shop No. 15, Verma Market,<br>
+                                    Ayodhya - Lucknow Road,<br>
+                                    Near BOI ATM, Nawabganj,<br>
+                                    Barabanki, Uttar Pradesh 225001
+                                </p>
+                                <a href="https://www.google.com/maps/place/National+Electric+Works/@26.9273974,81.1985783,774m/data=!3m2!1e3!4b1!4m6!3m5!1s0x399961c5655f092d:0xe4e209ea2d278e80!8m2!3d26.9273974!4d81.2011532!16s%2Fg%2F11s7jm3x2p?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"
+                                   target="_blank"
+                                   class="inline-block mt-3 text-brand-orange text-sm font-bold hover:text-white transition">
+                                    <i class="fa-solid fa-map-location-dot mr-1"></i> View on Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0 text-brand-orange">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Phone</h4>
+                                <p class="text-gray-400 text-sm mt-1">+91 79052 45804</p>
+                                <p class="text-gray-500 text-xs">Call for repair estimates</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 relative h-64 md:h-auto rounded-xl overflow-hidden bg-gray-800 group border border-white/10">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3371.973289157655!2d81.19857827521291!3d26.927397376638453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399961c5655f092d%3A0xe4e209ea2d278e80!2sNational%20Electric%20Works!5e1!3m2!1sen!2sin!4v1768132604609!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="absolute bottom-4 left-4 pointer-events-none z-10">
+                        <div class="bg-black/90 backdrop-blur px-4 py-2 rounded-lg border-l-4 border-brand-orange shadow-2xl">
+                            <p class="text-white font-bold text-sm">Near BOI ATM</p>
+                            <p class="text-gray-400 text-xs">Verma Market, Nawabganj</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer th:replace="~{fragment::footer}"></footer>
+
+<div th:replace="~{fragment :: js}"></div>
+
+</body>
+</html>
