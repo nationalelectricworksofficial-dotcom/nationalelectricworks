@@ -69,77 +69,81 @@
         <div class="flex justify-between h-20 items-center">
 
             <a href="/home" class="flex items-center gap-3 group">
-
                 <div class="relative w-10 h-10 flex items-center justify-center bg-white/5 rounded-lg border border-white/10 shadow-lg transition-all duration-300 group-hover:border-[#FFFF00] group-hover:shadow-[0_0_30px_rgba(255,255,0,0.5)]">
-
                     <i class="fa-solid fa-bolt text-brand-orange text-xl transition-all duration-300 group-hover:text-[#FFFF00] electric-bolt-anim"></i>
                 </div>
-
                 <div>
                     <h1 class="font-heading font-bold text-xl text-white tracking-tight leading-none group-hover:text-white transition">NATIONAL</h1>
-
                     <p class="text-[10px] text-gray-500 font-medium uppercase tracking-[0.2em] transition group-hover:text-[#FFFF00]">Electric Works</p>
                 </div>
             </a>
 
             <div class="hidden lg:flex items-center gap-8 font-medium text-sm">
-
                 <a href="/home" class="relative text-white hover:text-brand-orange transition-colors duration-300 group/link">
                     Home
                     <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-orange transition-all duration-300 group-hover/link:w-full"></span>
                 </a>
-
                 <a href="/repair" class="relative text-gray-400 hover:text-white transition-colors duration-300 group/link flex items-center gap-1">
                     Repair Services
                     <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-orange transition-all duration-300 group-hover/link:w-full"></span>
                 </a>
-
                 <a href="/spare" class="relative text-gray-400 hover:text-white transition-colors duration-300 group/link flex items-center gap-1">
                     Spare Parts
                     <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-orange transition-all duration-300 group-hover/link:w-full"></span>
                 </a>
-
                 <a href="/about" class="relative text-gray-400 hover:text-white transition-colors duration-300 group/link">
                     About Us
                     <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-orange transition-all duration-300 group-hover/link:w-full"></span>
                 </a>
-
                 <a href="/welding" class="text-brand-orange flex items-center gap-2 font-bold hover:text-orange-400 transition-colors bg-brand-orange/10 px-3 py-1.5 rounded-md border border-brand-orange/20">
                     <i class="fa-solid fa-fire-burner animate-pulse"></i> Welding Sales
                 </a>
             </div>
 
             <div class="hidden lg:flex items-center gap-6">
-
                 <div class="flex items-center gap-4 border-r border-white/10 pr-6">
-                    <a href="#" class="text-gray-400 hover:text-[#1877F2] hover:-translate-y-1 transition-all duration-300 text-lg" title="Facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-[#E4405F] hover:-translate-y-1 transition-all duration-300 text-lg" title="Instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-[#0A66C2] hover:-translate-y-1 transition-all duration-300 text-lg" title="LinkedIn">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-[#FF0000] hover:-translate-y-1 transition-all duration-300 text-lg" title="YouTube">
-                        <i class="fa-brands fa-youtube"></i>
-                    </a>
+                    <a href="#" class="text-gray-400 hover:text-[#1877F2] hover:-translate-y-1 transition-all duration-300 text-lg"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[#E4405F] hover:-translate-y-1 transition-all duration-300 text-lg"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[#0A66C2] hover:-translate-y-1 transition-all duration-300 text-lg"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-[#FF0000] hover:-translate-y-1 transition-all duration-300 text-lg"><i class="fa-brands fa-youtube"></i></a>
                 </div>
-
                 <a href="#contact" class="group relative px-6 py-2.5 bg-white text-black font-bold rounded-full overflow-hidden transition-all hover:scale-105 hover:shadow-[0_0_15px_rgba(255,255,255,0.4)]">
-                    <span class="relative z-10 group-hover:text-brand-orange transition-colors">
-                        <i class="fa-solid fa-phone mr-1"></i> Call Now
-                    </span>
+                    <span class="relative z-10 group-hover:text-brand-orange transition-colors"><i class="fa-solid fa-phone mr-1"></i> Call Now</span>
                     <div class="absolute inset-0 bg-black opacity-0 group-hover:opacity-10 transition-opacity"></div>
                 </a>
             </div>
 
-            <button class="lg:hidden text-2xl text-white hover:text-brand-orange transition">
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-white hover:text-brand-orange transition focus:outline-none">
                 <i class="fa-solid fa-bars-staggered"></i>
             </button>
         </div>
     </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden absolute top-20 left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all duration-300">
+        <div class="px-4 py-6 space-y-4">
+            <a href="/home" class="block text-white text-lg font-medium hover:text-brand-orange border-b border-white/5 pb-2">Home</a>
+            <a href="/repair" class="block text-gray-300 text-lg font-medium hover:text-brand-orange border-b border-white/5 pb-2">Repair Services</a>
+            <a href="/spare" class="block text-gray-300 text-lg font-medium hover:text-brand-orange border-b border-white/5 pb-2">Spare Parts</a>
+            <a href="/about" class="block text-gray-300 text-lg font-medium hover:text-brand-orange border-b border-white/5 pb-2">About Us</a>
+
+            <a href="/welding" class="flex items-center gap-2 text-brand-orange font-bold text-lg bg-brand-orange/10 px-4 py-3 rounded-lg border border-brand-orange/20">
+                <i class="fa-solid fa-fire-burner"></i> Welding Sales
+            </a>
+
+            <a href="#contact" class="block w-full text-center bg-white text-black font-bold py-3 rounded-lg hover:bg-brand-orange hover:text-white transition">
+                <i class="fa-solid fa-phone mr-2"></i> Call Now
+            </a>
+
+            <div class="flex justify-center gap-6 pt-4">
+                <a href="#" class="text-gray-400 hover:text-[#1877F2] text-xl"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#E4405F] text-xl"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#0A66C2] text-xl"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#FF0000] text-xl"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
 </nav>
+
 
 <!--Contents-->
 
@@ -247,6 +251,24 @@
             duration: 800,
             once: true,
             offset: 50
+        });
+    </script>
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+
+            // Optional: Change icon from bars to X
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars-staggered');
+            } else {
+                icon.classList.remove('fa-bars-staggered');
+                icon.classList.add('fa-xmark');
+            }
         });
     </script>
 </div>
