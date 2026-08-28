@@ -147,101 +147,829 @@
 
 <!--Contents-->
 
-<footer th:fragment="footer" class="relative bg-black border-t border-white/10 pt-20 pb-10 overflow-hidden">
+<footer th:fragment="footer"
+        class="relative bg-black border-t border-white/10 pt-20 pb-10 overflow-hidden">
 
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-1 bg-gradient-to-r from-transparent via-brand-orange/50 to-transparent blur-sm"></div>
-    <div class="absolute bottom-0 right-0 w-96 h-96 bg-brand-orange/5 rounded-full blur-[100px] pointer-events-none"></div>
+    <!-- Top Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-1
+                bg-gradient-to-r from-transparent via-brand-orange/50 to-transparent
+                blur-sm">
+    </div>
+
+    <!-- Bottom Glow -->
+    <div class="absolute bottom-0 right-0 w-96 h-96
+                bg-brand-orange/5 rounded-full blur-[100px]
+                pointer-events-none">
+    </div>
+
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+
+        <!-- ========================================================= -->
+        <!-- MAIN FOOTER CONTENT -->
+        <!-- ========================================================= -->
+
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 
+
+            <!-- ===================================================== -->
+            <!-- BRAND / ABOUT -->
+            <!-- ===================================================== -->
+
             <div class="lg:col-span-1">
-                <a href="#" class="flex items-center gap-3 mb-6 group">
-                    <div class="w-10 h-10 bg-brand-orange/10 flex items-center justify-center rounded-lg border border-brand-orange/20 group-hover:bg-brand-orange group-hover:text-black transition-all duration-300">
-                        <i class="fa-solid fa-bolt text-brand-orange text-xl group-hover:text-black transition-colors"></i>
+
+                <!-- Logo / Brand -->
+                <a href="#"
+                   class="flex items-center gap-3 mb-6 group">
+
+                    <div class="w-10 h-10
+                                bg-brand-orange/10
+                                flex items-center justify-center
+                                rounded-lg
+                                border border-brand-orange/20
+                                group-hover:bg-brand-orange
+                                group-hover:text-black
+                                transition-all duration-300">
+
+                        <i class="fa-solid fa-bolt
+                                  text-brand-orange
+                                  text-xl
+                                  group-hover:text-black
+                                  transition-colors">
+                        </i>
+
                     </div>
+
+
                     <div>
-                        <h3 class="text-xl font-heading font-bold text-white tracking-tight">NATIONAL</h3>
-                        <p class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Electric Works</p>
+
+                        <h3 class="text-xl font-heading font-bold
+                                   text-white tracking-tight">
+                            NATIONAL
+                        </h3>
+
+                        <p class="text-[10px]
+                                  text-gray-500
+                                  uppercase
+                                  tracking-widest
+                                  font-bold">
+                            Electric Works
+                        </p>
+
                     </div>
+
                 </a>
-                <p class="text-gray-400 text-sm leading-relaxed mb-8">
-                    Nawabganj's premier engineering workshop. We combine traditional craftsmanship with modern diagnostic tools to keep your business running.
+
+
+                <!-- Description -->
+                <p class="text-gray-400
+                          text-sm
+                          leading-relaxed
+                          mb-8">
+
+                    Nawabganj's premier engineering workshop.
+                    We combine traditional craftsmanship with modern
+                    diagnostic tools to keep your business running.
+
                 </p>
 
+
+                <!-- ================================================= -->
+                <!-- SOCIAL LINKS -->
+                <!-- ================================================= -->
+
                 <div class="flex items-center gap-3">
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-gray-400 transition-all duration-300 hover:-translate-y-1 hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2] hover:shadow-[0_0_15px_rgba(24,119,242,0.5)]">
+
+
+                    <!-- Facebook -->
+                    <a href="#"
+                       aria-label="Facebook"
+                       class="w-10 h-10
+                              rounded-full
+                              bg-white/5
+                              border border-white/5
+                              flex items-center justify-center
+                              text-gray-400
+                              transition-all duration-300
+                              hover:-translate-y-1
+                              hover:bg-[#1877F2]
+                              hover:text-white
+                              hover:border-[#1877F2]
+                              hover:shadow-[0_0_15px_rgba(24,119,242,0.5)]">
+
                         <i class="fa-brands fa-facebook-f"></i>
+
                     </a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-gray-400 transition-all duration-300 hover:-translate-y-1 hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] hover:text-white hover:border-transparent hover:shadow-[0_0_15px_rgba(220,39,67,0.5)]">
+
+
+                    <!-- Instagram -->
+                    <a href="#"
+                       aria-label="Instagram"
+                       class="w-10 h-10
+                              rounded-full
+                              bg-white/5
+                              border border-white/5
+                              flex items-center justify-center
+                              text-gray-400
+                              transition-all duration-300
+                              hover:-translate-y-1
+                              hover:bg-gradient-to-tr
+                              hover:from-[#f09433]
+                              hover:via-[#dc2743]
+                              hover:to-[#bc1888]
+                              hover:text-white
+                              hover:border-transparent
+                              hover:shadow-[0_0_15px_rgba(220,39,67,0.5)]">
+
                         <i class="fa-brands fa-instagram"></i>
+
                     </a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-gray-400 transition-all duration-300 hover:-translate-y-1 hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] hover:shadow-[0_0_15px_rgba(10,102,194,0.5)]">
+
+
+                    <!-- LinkedIn -->
+                    <a href="#"
+                       aria-label="LinkedIn"
+                       class="w-10 h-10
+                              rounded-full
+                              bg-white/5
+                              border border-white/5
+                              flex items-center justify-center
+                              text-gray-400
+                              transition-all duration-300
+                              hover:-translate-y-1
+                              hover:bg-[#0A66C2]
+                              hover:text-white
+                              hover:border-[#0A66C2]
+                              hover:shadow-[0_0_15px_rgba(10,102,194,0.5)]">
+
                         <i class="fa-brands fa-linkedin-in"></i>
+
                     </a>
-                    <a href="https://wa.me/917905245804" class="w-10 h-10 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-gray-400 transition-all duration-300 hover:-translate-y-1 hover:bg-[#25D366] hover:text-white hover:border-[#25D366] hover:shadow-[0_0_15px_rgba(37,211,102,0.5)]">
+
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/917905245804"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp"
+                       class="w-10 h-10
+                              rounded-full
+                              bg-white/5
+                              border border-white/5
+                              flex items-center justify-center
+                              text-gray-400
+                              transition-all duration-300
+                              hover:-translate-y-1
+                              hover:bg-[#25D366]
+                              hover:text-white
+                              hover:border-[#25D366]
+                              hover:shadow-[0_0_15px_rgba(37,211,102,0.5)]">
+
                         <i class="fa-brands fa-whatsapp text-lg"></i>
+
                     </a>
+
                 </div>
+
             </div>
 
+
+
+            <!-- ===================================================== -->
+            <!-- OUR EXPERTISE -->
+            <!-- ===================================================== -->
+
             <div>
-                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-l-2 border-brand-orange pl-3">Our Expertise</h4>
+
+                <h4 class="text-white
+                           font-bold
+                           mb-6
+                           uppercase
+                           text-sm
+                           tracking-widest
+                           border-l-2
+                           border-brand-orange
+                           pl-3">
+
+                    Our Expertise
+
+                </h4>
+
+
                 <ul class="space-y-3">
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Motor Winding</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Submersible Repair</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> RMC Panel Repair</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> 3-Phase Generators</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Power Tools</a></li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Motor Winding
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Submersible Repair
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            RMC Panel Repair
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            3-Phase Generators
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Power Tools
+
+                        </a>
+
+                    </li>
+
+
                 </ul>
+
             </div>
 
+
+
+            <!-- ===================================================== -->
+            <!-- STORE PRODUCTS -->
+            <!-- ===================================================== -->
+
             <div>
-                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-l-2 border-brand-orange pl-3">Store Products</h4>
+
+                <h4 class="text-white
+                           font-bold
+                           mb-6
+                           uppercase
+                           text-sm
+                           tracking-widest
+                           border-l-2
+                           border-brand-orange
+                           pl-3">
+
+                    Store Products
+
+                </h4>
+
+
                 <ul class="space-y-3">
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Inverter Welders</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Arc Transformers</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Spare Parts</a></li>
-                    <li><a href="#" class="text-gray-500 hover:text-brand-orange text-sm flex items-center gap-2 transition-colors group"><i class="fa-solid fa-angle-right text-xs opacity-0 group-hover:opacity-100 transition-opacity"></i> Cables & Holders</a></li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Inverter Welders
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Arc Transformers
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Spare Parts
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="#"
+                           class="text-gray-500
+                                  hover:text-brand-orange
+                                  text-sm
+                                  flex items-center gap-2
+                                  transition-colors
+                                  group">
+
+                            <i class="fa-solid fa-angle-right
+                                      text-xs
+                                      opacity-0
+                                      group-hover:opacity-100
+                                      transition-opacity">
+                            </i>
+
+                            Cables & Holders
+
+                        </a>
+
+                    </li>
+
+
                 </ul>
+
             </div>
 
+
+
+            <!-- ===================================================== -->
+            <!-- CONTACT -->
+            <!-- ===================================================== -->
+
             <div>
-                <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest border-l-2 border-brand-orange pl-3">Get in Touch</h4>
+
+                <h4 class="text-white
+                           font-bold
+                           mb-6
+                           uppercase
+                           text-sm
+                           tracking-widest
+                           border-l-2
+                           border-brand-orange
+                           pl-3">
+
+                    Get in Touch
+
+                </h4>
+
+
                 <ul class="space-y-4">
+
+
+                    <!-- Address -->
                     <li class="flex items-start gap-4 group">
-                        <div class="mt-1 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-brand-orange group-hover:text-black transition-colors">
+
+                        <div class="mt-1
+                                    w-8 h-8
+                                    rounded-full
+                                    bg-white/5
+                                    flex items-center justify-center
+                                    shrink-0
+                                    group-hover:bg-brand-orange
+                                    group-hover:text-black
+                                    transition-colors">
+
                             <i class="fa-solid fa-location-dot text-xs"></i>
+
                         </div>
-                        <span class="text-gray-500 text-sm group-hover:text-gray-300 transition-colors">Shop No 15, Verma Market,<br>Ayodhya - Lucknow Rd,<br>Nawabganj, Barabanki</span>
+
+
+                        <span class="text-gray-500
+                                     text-sm
+                                     group-hover:text-gray-300
+                                     transition-colors">
+
+                            Shop No 15, Verma Market,<br>
+                            Ayodhya - Lucknow Rd,<br>
+                            Nawabganj, Barabanki
+
+                        </span>
+
                     </li>
+
+
+
+                    <!-- Phone -->
                     <li class="flex items-center gap-4 group">
-                        <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-brand-orange group-hover:text-black transition-colors">
+
+                        <div class="w-8 h-8
+                                    rounded-full
+                                    bg-white/5
+                                    flex items-center justify-center
+                                    shrink-0
+                                    group-hover:bg-brand-orange
+                                    group-hover:text-black
+                                    transition-colors">
+
                             <i class="fa-solid fa-phone text-xs"></i>
+
                         </div>
-                        <span class="text-white font-bold text-sm group-hover:text-brand-orange transition-colors">+91 7905245804</span>
+
+
+                        <a href="tel:+917905245804"
+                           class="text-white
+                                  font-bold
+                                  text-sm
+                                  group-hover:text-brand-orange
+                                  transition-colors">
+
+                            +91 7905245804
+
+                        </a>
+
                     </li>
+
+
+
+                    <!-- Email -->
                     <li class="flex items-center gap-4 group">
-                        <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-brand-orange group-hover:text-black transition-colors">
+
+                        <div class="w-8 h-8
+                                    rounded-full
+                                    bg-white/5
+                                    flex items-center justify-center
+                                    shrink-0
+                                    group-hover:bg-brand-orange
+                                    group-hover:text-black
+                                    transition-colors">
+
                             <i class="fa-regular fa-envelope text-xs"></i>
+
                         </div>
-                        <span class="text-gray-500 text-sm group-hover:text-white transition-colors">help@nationalelectric.com</span>
+
+
+                        <a href="mailto:help@nationalelectric.com"
+                           class="text-gray-500
+                                  text-sm
+                                  group-hover:text-white
+                                  transition-colors">
+
+                            help@nationalelectric.com
+
+                        </a>
+
                     </li>
+
+
                 </ul>
+
             </div>
+
         </div>
 
-        <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-            <p class="text-gray-600 text-xs text-center md:text-left">
-                &copy; 2026 National Electric Works. All Rights Reserved.
-            </p>
-            <div class="flex items-center gap-6 text-xs font-medium text-gray-500">
-                <a href="#" class="hover:text-brand-orange transition-colors">Privacy Policy</a>
-                <a href="#" class="hover:text-brand-orange transition-colors">Terms of Service</a>
-                <span class="flex items-center gap-1">Made with <i class="fa-solid fa-heart text-red-500 text-[10px] animate-pulse"></i> in India</span>
+
+
+        <!-- ========================================================= -->
+        <!-- BOTTOM FOOTER -->
+        <!-- ========================================================= -->
+
+        <div class="border-t border-white/5 pt-8">
+
+
+            <div class="flex flex-col lg:flex-row
+                        justify-between
+                        items-center
+                        gap-7">
+
+
+                <!-- ================================================= -->
+                <!-- LEFT SIDE : COPYRIGHT + VISITOR COUNTER -->
+                <!-- ================================================= -->
+
+                <div class="flex flex-col sm:flex-row
+                            items-center
+                            justify-center
+                            gap-4 sm:gap-5">
+
+
+                    <!-- Copyright -->
+                    <p class="text-gray-600
+                              text-xs
+                              text-center
+                              sm:text-left
+                              whitespace-nowrap">
+
+                        &copy; 2026 National Electric Works.
+                        All Rights Reserved.
+
+                    </p>
+
+
+
+                    <!-- ================================================= -->
+                    <!-- VISITOR COUNTER -->
+                    <!-- ================================================= -->
+
+                    <div
+                            class="flex items-center justify-center"
+                            style="
+                            width:190px;
+                            height:75px;
+                            overflow:hidden;
+                            flex-shrink:0;
+                        "
+                    >
+
+                        <div
+                                style="
+                                transform:scale(0.72);
+                                transform-origin:center center;
+                                width:260px;
+                                height:105px;
+                                display:flex;
+                                align-items:center;
+                                justify-content:center;
+                            "
+                        >
+
+                            <script
+                                    src="https://www.stats4u.net/s4u.js"
+                                    data-id="9269747589"
+                                    data-style="2900"
+                                    async>
+                            </script>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================================================= -->
+                <!-- RIGHT SIDE -->
+                <!-- ================================================= -->
+
+                <div class="flex flex-col sm:flex-row
+                            items-center
+                            justify-center
+                            gap-5 sm:gap-7">
+
+
+                    <!-- Policies -->
+                    <div class="flex items-center gap-5
+                                text-xs
+                                font-medium
+                                text-gray-500">
+
+                        <a href="#"
+                           class="hover:text-brand-orange
+                                  transition-colors">
+
+                            Privacy Policy
+
+                        </a>
+
+
+                        <a href="#"
+                           class="hover:text-brand-orange
+                                  transition-colors">
+
+                            Terms of Service
+
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- Made in India -->
+                    <span class="flex items-center gap-1
+                                 text-xs
+                                 font-medium
+                                 text-gray-500">
+
+                        Made with
+
+                        <i class="fa-solid fa-heart
+                                  text-red-500
+                                  text-[10px]
+                                  animate-pulse">
+                        </i>
+
+                        in India
+
+                    </span>
+
+
+
+                    <!-- Vertical Divider -->
+                    <div class="hidden sm:block
+                                w-px
+                                h-8
+                                bg-white/10">
+                    </div>
+
+
+
+                    <!-- ================================================= -->
+                    <!-- DEVELOPED BY THE ADVERTISERS -->
+                    <!-- ================================================= -->
+
+                    <a
+                            href="https://theadvertisers.in"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="The Advertisers - Website Development"
+                            class="group flex items-center gap-3"
+                    >
+
+
+                        <!-- The Advertisers Logo -->
+                        <div
+                                class="w-12 h-12
+                                   rounded-full
+                                   overflow-hidden
+                                   border border-white/10
+                                   bg-black
+                                   flex items-center justify-center
+                                   shrink-0
+                                   group-hover:border-brand-orange/60
+                                   group-hover:shadow-[0_0_20px_rgba(255,140,0,0.25)]
+                                   transition-all duration-300"
+                        >
+
+                            <img
+                                    src="/tad.png"
+                                    alt="The Advertisers"
+                                    class="w-full h-full
+                                       object-cover
+                                       group-hover:scale-105
+                                       transition-transform duration-300"
+                            >
+
+                        </div>
+
+
+
+                        <!-- Developer Text -->
+                        <div class="leading-tight">
+
+                            <p class="text-[9px]
+                                      text-gray-600
+                                      uppercase
+                                      tracking-widest
+                                      mb-1">
+
+                                Website Developed By
+
+                            </p>
+
+
+                            <p class="text-sm
+                                      font-bold
+                                      text-gray-400
+                                      group-hover:text-brand-orange
+                                      transition-colors
+                                      duration-300">
+
+                                The Advertisers
+
+                            </p>
+
+
+                            <p class="text-[10px]
+                                      text-gray-600
+                                      group-hover:text-gray-400
+                                      transition-colors">
+
+                                theadvertisers.in
+
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
             </div>
+
         </div>
+
     </div>
+
 </footer>
 
 <div th:fragment="js">
